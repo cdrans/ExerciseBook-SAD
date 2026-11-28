@@ -339,7 +339,9 @@ ${q_{BC}} = \left( { - 0.17\frac{N}{{m{m^2}}}} \right){s_3} + 246\frac{N}{{mm}}$
 
 The shear flows are symmetric across the line of symmetry.
 
-$\tau_{max} = 30.2~MPa$
+$\tau_{max} = 30.8~MPa$ and occurs in BD at points B and D
+
+**NOTE:** The maximum shear stress does not act at the point of maximum shear flow in this case (which would be the midpoint of AB and ED). Although the shear flow is smaller at points B and D than at the N.A., since the thickness is smaller in the upper flange than the webs, the shear stress is actually higher at in the flanges.
 
 :::
 :::{tab-item} Intermediate Answers
