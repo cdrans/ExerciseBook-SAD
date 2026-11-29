@@ -133,7 +133,7 @@ Consider the non-symmetric thin-walled channel profile shown below. Derive the e
 ::::{tab-set}
 :::{tab-item} Final Answer
 
-$\xi  = \frac{{45}}{{97}}a$
+$\xi  = -\frac{{45}}{{97}}a$
 
 $\eta  = \frac{{46}}{{97}}a$
 
