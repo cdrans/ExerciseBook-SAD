@@ -181,7 +181,7 @@ The shear centre is located $1.2r$ to the left of point $O$ along the horizontal
 
 Relevant Section Properties for coordinate frame $x$ positive to the left and $y$ positive down:
 
-${I_{xx}} = 2.32t{r^3}$
+${I_{xx}} = 2.62t{r^3}$
 
 :::
 ::::
