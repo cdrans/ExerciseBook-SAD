@@ -22,13 +22,13 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="4.92353"
      inkscape:cx="244.64155"
-     inkscape:cy="61.84587"
+     inkscape:cy="61.845871"
      inkscape:window-width="2560"
      inkscape:window-height="1334"
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="Layer_1" />
+     inkscape:current-layer="g56" />
   <defs
      id="defs32">
     <style
@@ -565,31 +565,19 @@
          id="tspan36">x</tspan></text>
     <text
        class="cls-29"
-       transform="translate(69.77 81.48)"
+       transform="translate(69.77,81.48)"
        id="text40"><tspan
          class="cls-48"
          x="0"
          y="0"
-         id="tspan37">T</tspan><tspan
-         x="4.84"
-         y="0"
-         xml:space="preserve"
-         id="tspan38"> = 5 kNm</tspan><tspan
-         class="cls-44"
-         x="41.62"
-         y="0"
-         id="tspan39">/</tspan><tspan
-         class="cls-33"
-         x="44.83"
-         y="0"
-         id="tspan40">m</tspan></text>
+         id="tspan37">T = 0.5 kNm/m</tspan></text>
     <text
        class="cls-28"
-       transform="translate(133.03 21.37) rotate(20)"
+       transform="rotate(20,5.9173538,387.91031)"
        id="text41"><tspan
          x="0"
          y="0"
-         id="tspan41">3.6 m</tspan></text>
+         id="tspan41">3.8 m</tspan></text>
     <line
        class="cls-7"
        x1="187.88"
@@ -761,11 +749,11 @@
        id="path55" />
     <text
        class="cls-28"
-       transform="translate(191.08 41.66) rotate(20)"
+       transform="rotate(20,-22.5928,562.66427)"
        id="text55"><tspan
          x="0"
          y="0"
-         id="tspan55">0.4 m</tspan></text>
+         id="tspan55">0.2 m</tspan></text>
   </g>
   <path
      class="cls-23"

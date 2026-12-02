@@ -133,7 +133,7 @@ Consider the non-symmetric thin-walled channel profile shown below. Derive the e
 ::::{tab-set}
 :::{tab-item} Final Answer
 
-$\xi  = \frac{{45}}{{97}}a$
+$\xi  = -\frac{{45}}{{97}}a$
 
 $\eta  = \frac{{46}}{{97}}a$
 
@@ -339,14 +339,15 @@ ${q_{BC}} = \left( { - 0.17\frac{N}{{m{m^2}}}} \right){s_3} + 246\frac{N}{{mm}}$
 
 The shear flows are symmetric across the line of symmetry.
 
-$\tau_{max} = 30.2~MPa$
+$\tau_{max} = 30.8~MPa$ and occurs in BD at points B and D
+
 
 :::
 :::{tab-item} Intermediate Answers
 
 Relevant section properties: $I_{xx} = 101.25 \times 10^8~mm^4$
 
-The location of the maximum shear stress will correspond to the location of the N.A. for the internal moment that will develop as a result of the vertical shear force.
+The location of the maximum shear flow will correspond to the location of the N.A. for the internal moment that will develop as a result of the vertical shear force. However, the question asks for max shear stress, and since the tickness is smaller in the upper flange than the webs where the N.A. passes, you need to check if the largest shear flow in the upper flange will cause a larger shear stress than the point of maximum shear flow. 
 
 :::
 ::::
