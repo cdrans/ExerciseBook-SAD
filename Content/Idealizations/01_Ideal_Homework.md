@@ -108,7 +108,7 @@ Relevant section properties: ${I_{xx}} = 1.578 \times {10^8}~m{m^4}$
 ````{exercise} 
 :label: hw_combined_4
 
-You are now asked to analyze a new wingbox profile shown below. The wingbox has a thickness of $2.0~mm$ everywhere except the vertical web $36$ which has a thickness of $4.0~mm$. Calculate the rate of twist and maximum shear stress in the wingbox for an internal vertical shear force of $50~kN$ aligned with web $36$. You can assume the wingbox is made of a single material with a shear modulus $G = 25000 N/mm^2$.
+You are now asked to analyze a new wingbox profile shown below. The wingbox has a thickness of $2.0~mm$ everywhere except the vertical web $36$ which has a thickness of $4.0~mm$. Calculate the maximum shear stress in the wingbox for an internal vertical shear force of $50~kN$ aligned with web $36$. You can assume the wingbox is made of a single material with a shear modulus $G = 25000 N/mm^2$.
 
 ```{figure} ./Figures/hw_combined_4.svg
 :alt: Thin-walled symmetric wingbox profile with a variable thickness. The profile is subjected to an internal shear force of 50 kN aligned with web 36 of the section.
@@ -121,14 +121,12 @@ You are now asked to analyze a new wingbox profile shown below. The wingbox has 
 ::::{tab-set}
 :::{tab-item} Final Answer
 
-Rate of twist: $\frac{d\theta}{dz}=3.23 \times 10^{-4}~rad/mm$
-
 Maximum shear stress: $\tau_{max} = 441.3~MPa$
 
 :::
 :::{tab-item} Intermediate Answers
 
-Relevant section properties: ${I_{xx}} = 8.8 \times {10^5}~m{m^4}$
+Relevant section properties: ${I_{xx}} = 1.5 \times {10^6}~m{m^4}$
 
 :::
 ::::
