@@ -31,7 +31,7 @@ Consider the wing box section shown below consisting of two closed cells $1278$ 
 ::::{tab-set}
 :::{tab-item} Final Answer
 
-The shear stress at the midpoint of web 34 is: $\tau = 48.2~MPa$
+The shear stress at the midpoint of web 36 is: $\tau = 48.2~MPa$
 
 :::
 :::{tab-item} Intermediate Answers
